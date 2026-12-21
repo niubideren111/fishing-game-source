@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#48e6ff"/>
+      <stop offset="1" stop-color="#1554d4"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4f5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="180" height="180" rx="42" fill="#061a2d"/>
+  <rect x="10" y="10" width="160" height="160" rx="36" fill="url(#bg)"/>
+  <path d="M43 90 L13 67 L13 113 Z" fill="url(#fish)"/>
+  <ellipse cx="101" cy="90" rx="62" ry="39" fill="url(#fish)"/>
+  <circle cx="136" cy="80" r="8" fill="#06253c"/>
+  <path d="M120 61 C130 75 130 105 120 119" fill="none" stroke="#0d7bd5" stroke-width="6" stroke-linecap="round"/>
+  <path d="M95 61 C112 65 126 75 135 90 C126 105 112 115 95 119" fill="none" stroke="#35d3f3" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <path d="M44 135 C65 145 115 145 136 135" fill="none" stroke="#bff6ff" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+</svg>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>捕魚遊戲源碼部署評估｜環境、依賴與測試</title>
+<meta name="description" content="追龍捕魚專案評估：確認版本、依賴、隔離測試、資源、權限、備份及發佈檢查。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://niubideren111.github.io/fishing-game-source/zh-tw/deployment.html">
+ <link rel="alternate" hreflang="zh-CN" href="https://niubideren111.github.io/fishing-game-source/deployment.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://niubideren111.github.io/fishing-game-source/zh-tw/deployment.html">
+<link rel="alternate" hreflang="en" href="https://niubideren111.github.io/fishing-game-source/en/deployment.html">
+<link rel="alternate" hreflang="x-default" href="https://niubideren111.github.io/fishing-game-source/deployment.html">
+<meta property="og:type" content="website">
+ <meta property="og:site_name" content="追龍捕魚">
+ <meta property="og:locale" content="zh_TW">
+ <meta property="og:title" content="捕魚遊戲源碼部署評估｜環境、依賴與測試">
+ <meta property="og:description" content="追龍捕魚專案評估：確認版本、依賴、隔離測試、資源、權限、備份及發佈檢查。">
+ <meta property="og:url" content="https://niubideren111.github.io/fishing-game-source/zh-tw/deployment.html">
+ <meta property="og:image" content="https://niubideren111.github.io/fishing-game-source/assets/screenshots/zhui-long-fishing-lobby.webp">
+ <meta property="og:image:alt" content="追龍捕魚大廳與玩法入口">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="捕魚遊戲源碼部署評估｜環境、依賴與測試">
+ <meta name="twitter:description" content="追龍捕魚專案評估：確認版本、依賴、隔離測試、資源、權限、備份及發佈檢查。">
+ <meta name="twitter:image" content="https://niubideren111.github.io/fishing-game-source/assets/screenshots/zhui-long-fishing-lobby.webp">
+ <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "捕魚遊戲源碼部署評估｜環境、依賴與測試", "description": "追龍捕魚專案評估：確認版本、依賴、隔離測試、資源、權限、備份及發佈檢查。", "url": "https://niubideren111.github.io/fishing-game-source/zh-tw/deployment.html", "inLanguage": "zh-Hant", "isPartOf": {"@type": "WebSite", "name": "追龍捕魚", "url": "https://niubideren111.github.io/fishing-game-source/zh-tw/"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首頁", "item": "https://niubideren111.github.io/fishing-game-source/zh-tw/"}, {"@type": "ListItem", "position": 2, "name": "部署評估", "item": "https://niubideren111.github.io/fishing-game-source/zh-tw/deployment.html"}]}}</script>
+<meta name="theme-color" content="#0b4563">
+<link rel="icon" type="image/svg+xml" href="/fishing-game-source/assets/img/favicon.svg">
+<link rel="stylesheet" href="/fishing-game-source/assets/css/site.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="/fishing-game-source/zh-tw/"><img class="brand-logo" src="/fishing-game-source/assets/img/favicon.svg" alt="" width="48" height="48">追龍捕魚</a>
+<div class="lang"><a href="/fishing-game-source/deployment.html" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="/fishing-game-source/zh-tw/deployment.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/fishing-game-source/en/deployment.html" lang="en" hreflang="en">English</a></div>
+<nav class="nav" aria-label="專案文件"><a href="/fishing-game-source/zh-tw/">首頁</a><a href="/fishing-game-source/zh-tw/features.html">玩法與系統</a><a href="/fishing-game-source/zh-tw/architecture.html">技術架構</a><a href="/fishing-game-source/zh-tw/deployment.html" class="active" aria-current="page">部署評估</a><a href="/fishing-game-source/zh-tw/faq.html">常見問題</a><a href="https://github.com/niubideren111/fishing-game-source">GitHub</a></nav>
+</div></header>
+<main id="main"><div class="wrap"><section class="hero"><h1>部署評估 · 追龍捕魚</h1><p class="lead">追龍捕魚專案評估：確認版本、依賴、隔離測試、資源、權限、備份及發佈檢查。</p></section><section><h2>專案檢查</h2><p>核對完整檔案、Cocos 引擎版本、JavaScript/Python/C++/Node.js 依賴及第三方資源授權。公開片段不可單獨部署。</p></section><section><h2>隔離評估</h2><p>以獨立測試環境確認執行依賴、資源和設定，使用測試帳號與虛擬資料，不連接正式支付或可兌換獎勵服務。</p></section><section><h2>品質檢查</h2><p>測試大廳、玩法切換、斷線恢復、房間同步、炮台介面、鍛造、寵物、公會及後台權限，記錄結果。</p></section><section><h2>安全維護</h2><p>避免預設帳號、公開資料庫及硬編碼密鑰。依最小權限管理服務、日誌、備份與恢復。發佈前確認平台規範及所在地法規。</p></section><section><h2>專案文件</h2><ul><li><a href="/fishing-game-source/zh-tw/features.html">追龍捕魚玩法與功能｜漁場、鍛造、公會及寵物</a></li><li><a href="/fishing-game-source/zh-tw/architecture.html">追龍捕魚源碼架構｜Cocos、Python、C++、Node.js</a></li><li><a href="/fishing-game-source/zh-tw/deployment.html">捕魚遊戲源碼部署評估｜環境、依賴與測試</a></li><li><a href="/fishing-game-source/zh-tw/faq.html">追龍捕魚源碼常見問題｜技術棧及公開範圍</a></li></ul><p><a href="https://github.com/niubideren111/fishing-game-source/issues">GitHub Issues</a></p></section><p class="notice">說明：本資料供軟體架構、介面與技術評估參考，不提供真實資金下注、提現、可兌換獎勵或盈利承諾。</p></div></main>
+<footer class="site-foot"><div class="wrap"><p>追龍捕魚遊戲源碼 · <a href="https://github.com/niubideren111/fishing-game-source">GitHub 倉庫</a> · <a href="/fishing-game-source/sitemap.xml">Sitemap</a></p></div></footer>
+</body></html>

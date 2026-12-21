@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>追龙捕鱼源码｜街机捕鱼游戏源码与 RPG 系统</title>
+<meta name="description" content="追龙捕鱼（Zhui Long Fishing）游戏源码技术资料，包含海魔来袭、经典模式、找刺激、炮台、锻造、背包、公会、宠物及 Cocos 客户端与服务端架构说明。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://niubideren111.github.io/fishing-game-source/">
+ <link rel="alternate" hreflang="zh-CN" href="https://niubideren111.github.io/fishing-game-source/">
+<link rel="alternate" hreflang="zh-Hant" href="https://niubideren111.github.io/fishing-game-source/zh-tw/">
+<link rel="alternate" hreflang="en" href="https://niubideren111.github.io/fishing-game-source/en/">
+<link rel="alternate" hreflang="x-default" href="https://niubideren111.github.io/fishing-game-source/">
+<meta property="og:type" content="website">
+ <meta property="og:site_name" content="追龙捕鱼">
+ <meta property="og:locale" content="zh_CN">
+ <meta property="og:title" content="追龙捕鱼源码｜街机捕鱼游戏源码与 RPG 系统">
+ <meta property="og:description" content="追龙捕鱼（Zhui Long Fishing）游戏源码技术资料，包含海魔来袭、经典模式、找刺激、炮台、锻造、背包、公会、宠物及 Cocos 客户端与服务端架构说明。">
+ <meta property="og:url" content="https://niubideren111.github.io/fishing-game-source/">
+ <meta property="og:image" content="https://niubideren111.github.io/fishing-game-source/assets/screenshots/zhui-long-fishing-lobby.webp">
+ <meta property="og:image:alt" content="追龙捕鱼大厅及玩法入口">
+ <meta name="twitter:card" content="summary_large_image">
+ <meta name="twitter:title" content="追龙捕鱼源码｜街机捕鱼游戏源码与 RPG 系统">
+ <meta name="twitter:description" content="追龙捕鱼（Zhui Long Fishing）游戏源码技术资料，包含海魔来袭、经典模式、找刺激、炮台、锻造、背包、公会、宠物及 Cocos 客户端与服务端架构说明。">
+ <meta name="twitter:image" content="https://niubideren111.github.io/fishing-game-source/assets/screenshots/zhui-long-fishing-lobby.webp">
+ <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "追龙捕鱼源码｜街机捕鱼游戏源码与 RPG 系统", "description": "追龙捕鱼（Zhui Long Fishing）游戏源码技术资料，包含海魔来袭、经典模式、找刺激、炮台、锻造、背包、公会、宠物及 Cocos 客户端与服务端架构说明。", "url": "https://niubideren111.github.io/fishing-game-source/", "inLanguage": "zh-CN", "isPartOf": {"@type": "WebSite", "name": "追龙捕鱼", "url": "https://niubideren111.github.io/fishing-game-source/"}, "mainEntity": {"@type": "SoftwareSourceCode", "name": "追龙捕鱼游戏源码", "codeRepository": "https://github.com/niubideren111/fishing-game-source", "description": "当前 GitHub 仓库展示部分 Lua/C++ 文件及产品资料，不是完整可独立运行的游戏工程。以下完整产品功能与技术栈依据项目方说明；具体版本、授权及交付范围以实际资料核对。", "programmingLanguage": ["Lua", "C++"]}}</script>
+<meta name="theme-color" content="#0b4563">
+<link rel="icon" type="image/svg+xml" href="/fishing-game-source/assets/img/favicon.svg">
+<link rel="stylesheet" href="/fishing-game-source/assets/css/site.css">
+</head>
+<body>
+<header class="site-head"><div class="wrap">
+<a class="brand" href="/fishing-game-source/"><img class="brand-logo" src="/fishing-game-source/assets/img/favicon.svg" alt="" width="48" height="48">追龙捕鱼</a>
+<div class="lang"><a href="/fishing-game-source/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="/fishing-game-source/zh-tw/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="/fishing-game-source/en/" lang="en" hreflang="en">English</a></div>
+<nav class="nav" aria-label="项目文档"><a href="/fishing-game-source/" class="active" aria-current="page">首页</a><a href="/fishing-game-source/features.html">玩法与系统</a><a href="/fishing-game-source/architecture.html">技术架构</a><a href="/fishing-game-source/deployment.html">部署评估</a><a href="/fishing-game-source/faq.html">常见问题</a><a href="https://github.com/niubideren111/fishing-game-source">GitHub</a></nav>
+</div></header>
+<main id="main"><div class="wrap"><section class="hero"><h1>追龙捕鱼游戏源码</h1><p class="lead">追龙捕鱼（Zhui Long Fishing）是一款结合街机捕鱼与 RPG 成长系统的多人游戏。本文档聚焦游戏模块、客户端表现、服务端架构及项目评估。</p><p><a class="btn" href="/fishing-game-source/features.html">玩法与系统</a> <a class="btn ghost" href="https://github.com/niubideren111/fishing-game-source">GitHub 仓库</a></p><figure class="hero-banner"><img src="/fishing-game-source/assets/screenshots/zhui-long-fishing-lobby.webp" alt="追龙捕鱼大厅及玩法入口" width="1477" height="825" fetchpriority="high"><figcaption>追龙捕鱼大厅及玩法入口</figcaption></figure></section><div class="callout warn"><p>当前 GitHub 仓库展示部分 Lua/C++ 文件及产品资料，不是完整可独立运行的游戏工程。以下完整产品功能与技术栈依据项目方说明；具体版本、授权及交付范围以实际资料核对。</p></div><section><h2>核心功能</h2><div class="table-wrap"><table class="data"><tbody><tr><th scope="row">玩法入口</th><td>海魔来袭、经典模式、找刺激、快速开始</td></tr><tr><th scope="row">经典捕鱼</th><td>选房、鱼场、开炮、炮台倍率切换及技能界面</td></tr><tr><th scope="row">RPG 成长</th><td>锻造、炮台、背包、宠物、宠物乱斗</td></tr><tr><th scope="row">社交</th><td>公会、好友、绑定有礼</td></tr><tr><th scope="row">活动与界面</th><td>活动、排行、兑换、VIP、月卡、商城、客服</td></tr><tr><th scope="row">账号</th><td>登录、充值及月卡弹窗界面（仅描述 UI）</td></tr></tbody></table></div></section><section><h2>技术栈</h2><div class="table-wrap"><table class="data"><tbody><tr><th scope="row">客户端</th><td>Cocos（JavaScript）</td><td>大厅、渔场、动画和界面交互</td></tr><tr><th scope="row">服务端</th><td>Python + C++</td><td>多人房间、游戏状态及业务逻辑</td></tr><tr><th scope="row">运营后台</th><td>Node.js</td><td>管理页面与业务配置；具体接口需核实</td></tr><tr><th scope="row">通信与数据</th><td>WebSocket（仓库介绍）</td><td>实际协议、数据存储及版本需结合工程核对</td></tr></tbody></table></div></section><section><h2>实际游戏界面</h2><div class="shots"><div class="shot"><figure class=""><img src="/fishing-game-source/assets/screenshots/zhui-long-fishing-classic.webp" alt="经典捕鱼鱼群、任务界面" width="1471" height="820" loading="lazy" decoding="async"><figcaption>经典捕鱼鱼群、任务界面</figcaption></figure></div><div class="shot"><figure class=""><img src="/fishing-game-source/assets/screenshots/zhui-long-fishing-cannon.webp" alt="渔场与炮台升级提示" width="1468" height="820" loading="lazy" decoding="async"><figcaption>渔场与炮台升级提示</figcaption></figure></div><div class="shot"><figure class=""><img src="/fishing-game-source/assets/screenshots/zhui-long-fishing-skins.webp" alt="炮台外观商城界面" width="1456" height="820" loading="lazy" decoding="async"><figcaption>炮台外观商城界面</figcaption></figure></div></div></section><section><h2>项目文档</h2><ul><li><a href="/fishing-game-source/features.html">追龙捕鱼玩法与功能｜鱼场、锻造、公会及宠物</a></li><li><a href="/fishing-game-source/architecture.html">追龙捕鱼源码架构｜Cocos JavaScript、Python、C++、Node.js</a></li><li><a href="/fishing-game-source/deployment.html">捕鱼游戏源码部署评估｜环境、依赖与测试</a></li><li><a href="/fishing-game-source/faq.html">追龙捕鱼源码常见问题｜技术栈和公开范围</a></li></ul><p><a href="https://github.com/niubideren111/fishing-game-source/issues">GitHub Issues</a></p></section><p class="notice">说明：本资料供软件架构、界面与技术评估参考，不提供真实资金下注、提现、可兑换奖励服务或盈利承诺。</p></div></main>
+<footer class="site-foot"><div class="wrap"><p>追龙捕鱼游戏源码 · <a href="https://github.com/niubideren111/fishing-game-source">GitHub 仓库</a> · <a href="/fishing-game-source/sitemap.xml">Sitemap</a></p></div></footer>
+</body></html>
