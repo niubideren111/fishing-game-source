@@ -49,6 +49,14 @@ https://docs/screenshots/5555.png
 https://docs/screenshots/6666.png
 https://docs/screenshots/7777.png
 https://docs/screenshots/8888.png
+
+## 联系方式：
+
+TG：@fox_lovemyself
+
+邮箱：zyue02561@gmail.com
+
+
 ###  免责声明
 
 
