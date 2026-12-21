@@ -41,14 +41,34 @@
 
 
 ## 产品截图
-https://docs/screenshots/1111.png
-https://docs/screenshots/2222.png
-https://docs/screenshots/3333.png
-https://docs/screenshots/4444.png
-https://docs/screenshots/5555.png
-https://docs/screenshots/6666.png
-https://docs/screenshots/7777.png
-https://docs/screenshots/8888.png
+
+### 大厅与玩法入口
+
+![捕鱼游戏大厅与玩法入口](docs/screenshots/1111.png)
+
+### 模式与鱼场选择
+
+![模式与鱼场选择界面](docs/screenshots/2222.png)
+
+### 经典模式战斗画面
+
+![经典模式捕鱼战斗画面](docs/screenshots/4444.png)
+
+### 深海与幽灵船长战斗
+
+![深海巨兽与幽灵船长战斗界面](docs/screenshots/5555.png)
+
+### 技能特效与比赛场景
+
+![捕鱼技能特效与比赛模式场景](docs/screenshots/6666.png)
+
+### 找刺激与内置小游戏入口
+
+![找刺激玩法与小游戏入口](docs/screenshots/7777.png)
+
+### 图鉴、兑换与活动界面
+
+![图鉴兑换与活动界面](docs/screenshots/8888.png)
 
 ## 联系方式：
 
